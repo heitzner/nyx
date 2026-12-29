@@ -2,7 +2,6 @@
 
 {
   boot.blacklistedKernelModules = [ "nouveau" ];
-
   services.xserver.videoDrivers = [ "nvidia" ];
 
   hardware.nvidia = {
@@ -22,4 +21,5 @@
   };
 
   hardware.graphics.enable = true;
+
 }

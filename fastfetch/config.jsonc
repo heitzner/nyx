@@ -1,0 +1,90 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+      "type": "file",
+      "source": "~/.config/fastfetch/logo.txt",
+          "padding": {
+            "top": 0,
+            "right": 3,
+            "bottom": 2,
+            "left": 0
+        }
+  },
+  "display": {
+    "separator": "#|> ",
+    "brightColor": true,
+    "color": {
+      "keys": "white",
+      "title": "white",
+      "output": "white",
+      "separator": "white"
+    },
+    "bar": {
+      "width": 2,
+      "char": {
+        "elapsed": "#",
+        "total": "."
+      },
+      "border": {
+        "left": "[",
+        "right": "]"
+      },
+      "color": {
+        "elapsed": "white",
+        "total": "white",
+        "border": "white"
+      }
+    },
+    "percent": {
+      "type": 9,
+      "ndigits": 0
+    }
+  },
+  "modules": [
+      "break",
+    {
+      "type": "os",
+      "key": " os       ",
+      "format": "{name} {version-id} ({codename})"
+    },
+    {
+      "type": "kernel",
+      "key": " kernel   ",
+      "format": "{release}"
+    },
+    {
+      "type": "uptime",
+      "key": " uptime   "
+    },
+    {
+      "type": "packages",
+      "key": " pkgs     "
+    },
+    {
+      "type": "cpu",
+      "key": " cpu      ",
+      "format": "{name} ({cores-logical})"
+    },
+    {
+      "type": "gpu",
+      "key": " gpu      ",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": " mem      ",
+      "format": "{used} / {total} {percentage-bar}"
+    },
+    {
+      "type": "disk",
+      "key": " disk     ",
+      "folders": "/",
+      "format": "{size-used} / {size-total} {size-percentage-bar}"
+    },
+    {
+      "type": "command",
+      "key": " nix'd    ",
+      "text": "ls -d /nix/var/nix/profiles/system-*-link | wc -l"
+    }
+  ]
+}

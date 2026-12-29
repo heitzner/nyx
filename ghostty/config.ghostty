@@ -1,0 +1,6 @@
+# Config 
+font-family = "IosevkaTerm Slab Nerd Font Mono"
+font-size = 14
+theme = "Charcoal"
+working-directory = home
+maximize
