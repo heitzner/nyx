@@ -1,12 +1,11 @@
 nyx - it's just nix, y for an i
 ===============================
 
+Contains my old nix configuration, mostly for referencial purposes.
 Several things removed:
-
-++ hardware-configuration.nix
 
 ++ Epson
  - PPD (should be fine, but I removed it either way)
  - .deb (would break TOS, as I cannot redistribute it myself)
 
-This also does *not* contain flakes or home-manager, I'm new to the distribution itself.
+This also does *not* (kind of, the old-nix has it, lol) contain flakes or home-manager, I'm new to the distribution itself.
